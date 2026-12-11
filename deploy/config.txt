@@ -1,2 +1,2 @@
 APP_PORT=3000
-DEBUG=true
+DEBUG=false
